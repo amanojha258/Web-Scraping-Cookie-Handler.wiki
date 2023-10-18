@@ -10,5 +10,5 @@ If you find any issues or have suggestions for improvements, please feel free to
 
 ---
 
-*Copyright © 20XX Aman Ojha. This project is licensed under the terms of the [MIT License](https://github.com/amanojha258/Web-Scraping-Cookie-Handler/blob/main/LICENSE).*
+*Copyright © 20XX Aman Ojha(amanojha258). This project is licensed under the terms of the [MIT License](https://github.com/amanojha258/Web-Scraping-Cookie-Handler/blob/main/LICENSE).*
 
