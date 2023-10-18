@@ -2,7 +2,7 @@
 
 **## **Web Scraping Cookie Handler****
 
-* ****GitHub Repository**:** [Your GitHub Repository Link](https://github.com/amanojha258/Web-Scraping-Cookie-Handler/)
+* ****GitHub Repository**:** [GitHub Repository Link](https://github.com/amanojha258/Web-Scraping-Cookie-Handler/)
 * ****Report Issues**:** [GitHub Issues](https://github.com/amanojha258/Web-Scraping-Cookie-Handler/issues)
 * ****License**:** [MIT License](https://github.com/amanojha258/Web-Scraping-Cookie-Handler/blob/main/LICENSE)
 
